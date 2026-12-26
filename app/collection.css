@@ -1,0 +1,115 @@
+:root{
+ --page:#f8f4ef;--ink:#251b15;--sub:#705e4f;--soft:#efe7de;--line:#e2d6ca;--accent:#96612f;--neutral:#efe8e1;--warm:#f2e6d9;--cool:#e9e6e6;--night:#241913;
+}
+:root[data-theme="dark"]{--page:#1f1916;--ink:#fff7eb;--sub:#d4c2af;--soft:#302721;--line:#4a3a31;--accent:#e9b882}
+html{scrollbar-gutter:auto;scrollbar-width:thin;scrollbar-color:#967e633d transparent}
+.gallery-main #components{scroll-margin-top:0;padding-top:48px}
+.ng-gallery-head,.ng-gallery-head a,.ng-gallery-tools,.ng-gallery-search{display:flex;align-items:center}
+.ng-gallery-head{justify-content:space-between;margin:0 0 32px;align-items:end}
+.ng-gallery-head a{gap:5px;font-weight:620;letter-spacing:-.04em;width:fit-content}
+.ng-gallery-head svg:not(.lucide){width:22px}
+.ng-gallery-head h2{font:normal clamp(40px,4.6vw,68px)/1 "Times New Roman",serif;letter-spacing:-.061em;margin-top:.25em}
+.ng-gallery-head sup{top:-1.6em;font:500 14px var(--font-sans);letter-spacing:-.02em;margin-left:.6em;color:var(--sub)}
+.ng-gallery-tools{gap:5px}
+.ng-gallery-search,.ng-gallery-tools .tool{padding:0 12px;background:var(--soft);border:1px solid var(--line);height:40px;gap:9px;border-radius:20px;font-size:13px;color:var(--sub)}
+.ng-gallery-tools .tool{padding:0;width:40px}
+.ng-gallery-search:focus-within{outline:1px solid var(--sub)}
+.ng-gallery-search input{width:164px;color:var(--ink);outline:0}
+.ng-gallery-tools button[aria-pressed=true]{background:var(--ink);color:var(--page)}
+.demo.specimen,.stage{border-radius:24px}
+.demo.specimen{background:radial-gradient(ellipse at 75% 0,#fbf6f0,transparent 72%),#eaddcf;min-height:248px;box-shadow:inset 0 1px 1px #fffc,inset 0 -1px 2px #86634923}
+.demo.specimen[data-preview="liquid-glass-button"]{background:radial-gradient(ellipse at 54% 38%,#ffeec472,transparent 55%),url(/magnolia.png) center/cover}
+.demo.specimen[data-preview="shimmer-button"]{background:radial-gradient(ellipse at 7% 0,#806954,transparent 63%),linear-gradient(135deg,#493528,#231c19)}
+.demo.specimen[data-preview="ripple-button"]{background:repeating-radial-gradient(ellipse at 50% 50%,#e0d1be,#f2e9dc 21%,#f6eee6 22%,#eadfd1 24%,#e3d7c7 33%)}
+.demo.specimen[data-preview="morphing-button"],.demo.specimen[data-preview="split-button"]{background:linear-gradient(120deg,#dbd3c5,#f4efe5 48%,#d4c2ae)}
+.demo.specimen[data-preview="elastic-button"]{background:linear-gradient(158deg,#eddec9 25%,#fff3e3 54%,#ecc6a3)}
+.stage .ng-code-shortcut,.stage .save-tool{position:absolute;display:grid;place-items:center;top:11px;right:12px;height:32px;width:32px;border-radius:50%;border:1px solid #fffb;background:#fff9f181;color:#604d3b;backdrop-filter:blur(9px);transition:background .2s,transform .2s}
+.stage .save-tool[aria-pressed=true]{color:#865518;background:#fff2d8}
+.stage .ng-code-shortcut{right:auto;left:12px}
+.stage .ng-code-shortcut:hover,.stage .save-tool:hover{background:#fff8ed;color:#23150e;transform:translateY(-2px)}
+.stage .ng-code-shortcut svg{stroke-width:1.6}
+.meta{padding-inline:6px}
+.meta>span{font-weight:480}
+.dialog-body .demo.specimen{height:clamp(265px,38vh,370px)}
+.finder input,.finder button,.ng-settings button{width:100%;padding:13px 16px;border-radius:15px;text-align:left;font-size:14px}
+.finder input,.ng-settings button{margin-top:16px;background:var(--soft)}
+.finder input{margin-bottom:12px}
+.finder button{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.finder button small{color:var(--sub);text-align:right}
+.finder button[data-active=true],.finder button:hover,.ng-settings button:hover{background:var(--soft);box-shadow:inset 0 0 0 1px var(--line)}
+.ng-tour-board{margin-top:24px;position:relative}
+.ng-duration{position:absolute;inset:auto 20px 0;height:2px;background:var(--accent);transform-origin:left}
+.ng-tour .detail-controls{margin-bottom:0}
+@media(max-width:960px){
+ .ng-gallery-head{flex-wrap:wrap;gap:18px}
+ .gallery-main .categories{justify-content:space-between}
+ .ng-gallery-search{flex:1}
+ .ng-gallery-tools{width:100%}
+ .ng-gallery-head h2{font-size:clamp(33px,7vw,46px)}
+ .ng-gallery-search input{min-width:0;width:100%}
+ .ng-gallery-head sup{top:-1.1em}
+ .ng-gallery-head{margin-bottom:22px}
+ .gallery-main #components{padding-top:24px}
+ .gallery-main .categories button{padding-inline:1.2vw}
+}
+@media(max-width:920px){
+ .ng-showcase{height:auto;min-height:0;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:3cqw 2cqw;padding:4vw 4vw 6vw;container-type:normal;background:linear-gradient(170deg,#e4d3c8,#f1e5dc 50%,#decbba);font-size:1.8vw}
+ .ng-showcase>*{font-size:inherit;position:relative;inset:auto;width:100%;height:auto}
+ .ng-showcase .ng-ambience{position:absolute;width:162%;height:91vw;max-width:none;left:-14%;top:10vw;mask-image:linear-gradient(transparent,black 10%,black 69%,transparent);object-fit:fill}
+ .ng-showcase .ng-contours,.ng-showcase .ng-next,.ng-showcase>.ng-flare,.ng-showcase .ng-status{display:none}
+ .ng-rail{grid-column:1/-1;flex-direction:row;justify-content:space-between;padding:.55em 1em;background:var(--glass);border-radius:5em;border:1px solid var(--edge);box-shadow:0 .3em .9em #765a3721}
+ .ng-rail .ng-surface,.ng-mode:before{display:none}
+ .ng-rail-links{position:static;flex-direction:row;height:auto;width:55%;gap:.4em}
+ .ng-rail .ng-logo{margin:0;font-size:1.4em;display:flex;align-items:center}
+ .ng-rail .ng-logo svg{width:1.8em;height:1.8em}
+ .ng-rail-links button,.ng-rail-links button[aria-current],.ng-mode{position:static;width:3em;height:3em;justify-content:center;padding:0;border-radius:50%}
+ .ng-rail-links button:first-child{display:none}
+ .ng-rail-links button svg:not(.ng-surface),.ng-mode svg:not(.ng-surface){width:1.72em;height:1.72em}
+ .ng-showcase .ng-search{inset:auto;height:3.5em;font-size:1em;width:100%}
+ .ng-intro{grid-row:3;grid-column:1/-1;margin:2vw 0 1.5vw;pointer-events:none}
+ .ng-intro button{pointer-events:auto}
+ .ng-intro h1{font-size:6.8em;margin-top:.08em}
+ .ng-intro p{font-size:1.2em;max-width:57%}
+ .ng-intro h2{font-size:2em}
+ .ng-intro .ng-tagline{font-size:1em}
+ .ng-actions button{font-size:1.12em}
+ .ng-core{position:absolute;left:65vw;top:29vw;width:24vw;height:23vw}
+ .ng-player{aspect-ratio:340/190;grid-column:2;grid-row:4;font-size:1.68vw}
+ .ng-feature{aspect-ratio:320/161;grid-column:1;grid-row:4}
+ .ng-week{grid-row:5;grid-column:1;aspect-ratio:240/168;font-size:2.32vw}
+ .ng-weather{grid-row:5;grid-column:2;aspect-ratio:193/120;width:78%;margin:auto;font-size:2.25vw}
+ .ng-pad{width:62%;margin:auto;grid-column:1;grid-row:6}
+ .ng-console{grid-column:2;grid-row:6;aspect-ratio:300/139}
+ .ng-author,.ng-info{grid-row:7;padding:1em;min-height:5.7em}
+ .ng-info{font-size:1.5vw}
+ .ng-info button{gap:.45em}
+}
+@media(max-width:580px){
+ .ng-showcase{font-size:2.56vw;gap:4.5vw 2vw}
+ .ng-showcase .ng-ambience{width:180%;height:103vw;top:22vw;left:-18%}
+ .ng-showcase .ng-search{grid-row:2;grid-column:1/-1;width:60%;font-size:1.05em}
+ .ng-intro{margin-top:0}
+ .ng-intro h1{font-size:5.85em;letter-spacing:-.07em}
+ .ng-intro .ng-tagline{font-size:.92em}
+ .ng-intro h2{font-size:1.74em}
+ .ng-intro p{max-width:57%;line-height:1.5;font-size:1.22em}
+ .ng-actions{margin-top:2.4em}
+ .ng-actions button{font-size:1.19em}
+ .ng-actions .ng-explore{width:13.5em}
+ .ng-desktop{display:none}
+ .ng-core{top:42vw}
+ .ng-player,.ng-feature,.ng-console{grid-column:1/-1;grid-row:auto;font-size:3.3vw}
+ .ng-player{grid-row:4}
+ .ng-feature{grid-row:6}
+ .ng-console{grid-row:7;font-size:3.75vw}
+ .ng-week{font-size:2.5vw}
+ .ng-weather{font-size:2.9vw;width:100%}
+ .ng-pad{display:none}
+ .ng-author,.ng-info{grid-row:auto;grid-column:1/-1}
+ .ng-author{font-size:3.45vw}
+ .ng-info{font-size:2.85vw}
+ .ng-info button{gap:1em}
+ .ng-rail-links button,.ng-mode{width:3.4em;height:3.4em}
+ .ng-dates span{width:2.1em}
+ .gallery-main .categories button{font-size:clamp(11px,3.27vw,14px)}
+}
